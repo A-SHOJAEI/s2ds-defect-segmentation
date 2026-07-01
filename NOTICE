@@ -1,0 +1,10 @@
+s2ds-defect-segmentation
+Copyright (c) 2026 Alireza Shojaei (Virginia Tech)
+
+Original code and released model weights in this repository are licensed under the
+PolyForm Noncommercial License 1.0.0 (see LICENSE): free for noncommercial use,
+COMMERCIAL USE BY SEPARATE LICENSE ONLY — contact Alireza Shojaei <shojaei@vt.edu>.
+
+The S2DS dataset is distributed by its authors under its own license and is NOT
+redistributed here — obtain it from the source and comply with its terms.
+Third-party software dependencies remain under their respective licenses.

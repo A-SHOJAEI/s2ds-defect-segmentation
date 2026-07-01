@@ -1,0 +1,41 @@
+# --- weights / checkpoints (host on HuggingFace, not GitHub) ---
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# --- arrays / caches ---
+*.npy
+*.npz
+*.pkl
+
+# --- data / runs / logs ---
+data/
+runs/
+logs/
+exp/
+hardening_out/
+ckpt/
+checkpoints/
+outputs/
+*.log
+*.out
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- os / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# --- large media (keep only the small compressed contact sheets that are committed) ---
+*.mp4
+*.mov
+# (demo/contact_sheets/*.jpg are intentionally committed; they are small)
